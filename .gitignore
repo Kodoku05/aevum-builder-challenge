@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+wallet-*.txt
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+node_modules/
